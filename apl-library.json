@@ -1,0 +1,20 @@
+{
+  "name": "durabletask",
+  "package": "durabletask",
+  "version": "1.0.0",
+  "title": "مكتبة durabletask — مكتبة durabletask للغة APL للغة APL",
+  "description": "مكتبة durabletask للغة APL. كلمات عربية للغة APL تلف حزمة durabletask.",
+  "entry": "durabletask_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "durabletask"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "durabletask"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-durabletask"
+}
