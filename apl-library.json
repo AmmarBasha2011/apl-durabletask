@@ -3,7 +3,7 @@
  "package": "durabletask",
  "version": "1.0.0",
  "title": "مكتبة durabletask للغة APL",
- "description": "مكتبة durabletask للغة APL. كلمات عربية للغة APL تلف حزمة durabletask.",
+ "description": "تنسيق المهام الطويلة الأمد بأسماء عربية: تخزين الحمولات وخصائص الاستثناءات.",
  "entry": "durabletask_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
