@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة durabletask للغة APL
 
 مكتبة durabletask للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `durabletask`.
